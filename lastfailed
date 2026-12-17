@@ -1,0 +1,9 @@
+{
+  "integration_tests/test_ui.py::test_login_and_signup_are_available_without_language_gate": true,
+  "integration_tests/test_ui.py::test_full_portal_model_response_reaches_farmer[success]": true,
+  "integration_tests/test_ui.py::test_full_portal_model_response_reaches_farmer[unavailable]": true,
+  "integration_tests/test_ui.py::test_portal_submission_runs_once_and_shows_only_advice[text]": true,
+  "integration_tests/test_ui.py::test_portal_submission_runs_once_and_shows_only_advice[voice]": true,
+  "integration_tests/test_ui.py::test_portal_submission_runs_once_and_shows_only_advice[image]": true,
+  "integration_tests/test_ui.py::test_portal_submission_runs_once_and_shows_only_advice[attachment]": true
+}

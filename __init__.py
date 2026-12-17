@@ -1,0 +1,1 @@
+"""Satellite/soil source snapshot; provenance is documented in INTEGRATION.md."""
